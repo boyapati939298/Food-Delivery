@@ -110,4 +110,4 @@ Just raise an issue, and we will discuss it.
 
 ## Feedback
 
-If you have any feedback, please reach out to me [here](https://www.linkedin.com/in/latha-sree-ba809226b?)
+If you have any feedback, please reach out to me [here](https://www.linkedin.com/in/boyapati-pradeep-kumar-431862268)
